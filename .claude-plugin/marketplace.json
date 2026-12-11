@@ -18,7 +18,8 @@
         "./business-plan-advisor",
         "./mvp-validator",
         "./reddit-social-media-strategist",
-        "./elevator-pitch-advisor"
+        "./elevator-pitch-advisor",
+        "./fairvalid-email-verification"
       ]
     },
     {

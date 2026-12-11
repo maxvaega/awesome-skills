@@ -55,6 +55,12 @@ It covers everything from identifying the right subreddits and optimizing post t
 #### 🎤 **elevator-pitch-advisor**
 Expert elevator pitch consultant for creating compelling, concise 30-60 second introductions tailored to specific audiences and contexts. This skill should be used when users need to craft elevator pitches for job interviews, networking events, investor meetings, or social media profiles. Guides users through structured discovery, applies proven frameworks (Three C's, Four-Part Structure), integrates storytelling techniques, and delivers multiple pitch versions with industry-specific hooks and closing lines.
 
+#### ✉️ **FairValid email verification**
+
+[View skill](./fairvalid-email-verification/SKILL.md). Verifies user-provided email addresses through FairValid MCP, reads asynchronous job results and checks workspace credits. Useful when checking a contact list before planning outreach; it does not send messages or discover more contacts.
+
+Requires a FairValid account and OAuth or a scoped API key. Eligible workspaces share 300 free credits per month across clients and FairMatch, with optional paid credit top-ups. The skill is MIT licensed; the hosted service is proprietary. [Official source](https://github.com/moonlitnayeem/fairvalid-ai/tree/main/skills/email-verification) · [Connection guide](https://fairvalid.com/help/mcp).
+
 ### 🏗️ Technical Roles
 
 #### 🐍 **python-architect**
